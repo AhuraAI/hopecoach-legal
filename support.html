@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Hope Coach support. How the app works, how to get started, crisis resources, FAQ, and how to reach a person.">
+<title>Support — Hope Coach</title>
+<style>
+  :root {
+    --ink: #0B1017;
+    --slate: #141C27;
+    --slate-hi: #1D2836;
+    --rule: #27354A;
+    --chalk: #E8EDF5;
+    --mist: #8B9BB4;
+    --dusk: #64748F;
+    --dawn: #F2A33C;
+    --ember: #D8792A;
+    --signal: #3DD68C;
+    --alert: #E4574F;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--ink);
+    color: var(--chalk);
+    font: 400 17px/1.62 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    padding: 0 20px 80px;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+
+  header { padding: 56px 0 28px; }
+  .eyebrow {
+    font-size: 12px; font-weight: 600; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--dawn); margin: 0 0 14px;
+  }
+  h1 {
+    font: 600 clamp(28px, 6vw, 38px)/1.15 ui-rounded, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    margin: 0 0 14px; letter-spacing: -0.01em;
+  }
+  .meta { color: var(--mist); font-size: 15px; margin: 0; }
+
+  h2 {
+    font: 600 22px/1.3 ui-rounded, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    margin: 44px 0 12px; letter-spacing: -0.005em;
+  }
+  h3 {
+    font: 600 17px/1.4 ui-rounded, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    margin: 26px 0 6px;
+  }
+  p { margin: 0 0 16px; }
+  ul, ol { margin: 0 0 16px; padding-left: 22px; }
+  li { margin: 0 0 9px; }
+  strong { font-weight: 600; }
+  a { color: var(--dawn); text-decoration: none; border-bottom: 1px solid rgba(242,163,60,0.4); }
+  a:hover, a:focus { border-bottom-color: var(--dawn); }
+  a:focus-visible { outline: 2px solid var(--dawn); outline-offset: 3px; border-radius: 2px; }
+
+  /* Crisis block — the one place red is allowed */
+  .crisis {
+    background: var(--slate);
+    border: 1px solid var(--rule);
+    border-left: 3px solid var(--alert);
+    border-radius: 12px;
+    padding: 22px 24px;
+    margin: 28px 0 8px;
+  }
+  .crisis h2 { margin: 0 0 10px; font-size: 20px; }
+  .crisis p:last-child { margin-bottom: 0; }
+  .lines { list-style: none; margin: 16px 0 0; padding: 0; }
+  .lines li {
+    padding: 12px 0;
+    border-top: 1px solid var(--rule);
+    display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline;
+  }
+  .lines .num { font-weight: 600; font-size: 19px; color: var(--chalk); min-width: 132px; }
+  .lines .what { color: var(--mist); font-size: 15px; }
+
+  .card {
+    background: var(--slate);
+    border: 1px solid var(--rule);
+    border-radius: 12px;
+    padding: 20px 22px;
+    margin: 20px 0;
+  }
+  .card p:last-child, .card ul:last-child, .card ol:last-child { margin-bottom: 0; }
+  .card h3:first-child { margin-top: 0; }
+
+  .faq { border-top: 1px solid var(--rule); padding: 20px 0 4px; }
+  .faq:last-of-type { border-bottom: 1px solid var(--rule); margin-bottom: 8px; }
+  .faq h3 { margin: 0 0 8px; color: var(--dawn); }
+  .faq p:last-child { margin-bottom: 12px; }
+
+  .feature { margin: 0 0 18px; }
+  .feature strong { display: block; margin-bottom: 2px; }
+  .feature span { color: var(--mist); }
+
+  footer {
+    margin-top: 56px; padding-top: 26px;
+    border-top: 1px solid var(--rule);
+    color: var(--dusk); font-size: 14px;
+  }
+  footer a { color: var(--mist); border-bottom-color: rgba(139,155,180,0.35); }
+
+  @media (max-width: 520px) {
+    body { font-size: 16px; padding: 0 16px 60px; }
+    header { padding: 40px 0 22px; }
+    h2 { font-size: 20px; margin-top: 36px; }
+    .lines .num { min-width: 100%; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="eyebrow">Legacy Impact Technologies</p>
+  <h1>Hope Coach Support</h1>
+  <p class="meta">Everything you need to use the app, and how to reach a person
+  when the page does not answer it.</p>
+</header>
+
+<div class="crisis">
+  <h2>If you need help right now</h2>
+  <p>Do not wait for the app. Use one of these.</p>
+  <ul class="lines">
+    <li><span class="num"><a href="tel:988">Call or text 988</a></span>
+        <span class="what">Suicide &amp; Crisis Lifeline. 24/7, free, confidential.</span></li>
+    <li><span class="num"><a href="sms:741741&amp;body=HOME">Text HOME to 741741</a></span>
+        <span class="what">Crisis Text Line. 24/7, free, confidential.</span></li>
+    <li><span class="num"><a href="tel:911">Call 911</a></span>
+        <span class="what">If you or someone else is in immediate danger.</span></li>
+    <li><span class="num"><a href="tel:18006624357">1-800-662-4357</a></span>
+        <span class="what">SAMHSA National Helpline. Treatment referrals, 24/7.</span></li>
+    <li><span class="num"><a href="tel:211">Call 211</a></span>
+        <span class="what">Local help with housing, food, and utilities.</span></li>
+  </ul>
+</div>
+
+<h2>What Hope Coach does</h2>
+
+<p>Hope Coach is a 24/7 coach and accountability tool for people in the reentry
+continuum of care: residents of residential reentry centers, people on home
+confinement, and people under post-release supervision. It runs entirely on your
+phone.</p>
+
+<div class="feature"><strong>Twice-daily check-ins</strong><span>Morning and
+evening. Mood, one straight answer about whether you are safe and on track with
+your requirements, and a private note. Two minutes.</span></div>
+
+<div class="feature"><strong>A coach that answers at 3 a.m.</strong><span>Type or
+tap. It knows your goals, your streak, and your reason for doing this. It can
+also call you and speak out loud.</span></div>
+
+<div class="feature"><strong>The Core Four</strong><span>Sixteen short lessons
+across four phases: Suit Up, Get SMART, Fresh Start, Live NOW. Each one ends with
+a written reflection you keep.</span></div>
+
+<div class="feature"><strong>SMART goals</strong><span>Housing, employment, IDs
+and documents, family, health, money, education. Break it into milestones and
+check them off.</span></div>
+
+<div class="feature"><strong>A private journal</strong><span>A new prompt every
+day. Nobody else sees it.</span></div>
+
+<div class="feature"><strong>Local resources</strong><span>Housing, jobs, IDs,
+recovery, mental health, food, healthcare, education, and legal aid, pointed at
+services near you.</span></div>
+
+<div class="feature"><strong>Progress you can see</strong><span>Streak, points,
+badges, a 28-day check-in grid, and an accountability score with the math shown
+on the screen.</span></div>
+
+<h2>Getting started</h2>
+
+<div class="card">
+  <ol>
+    <li><strong>Open the app.</strong> There is no account to create, nothing to
+        sign up for, and no email address to hand over. If you want to look
+        around before you commit to anything, tap
+        <strong>See a demonstration first</strong> on the welcome screen.</li>
+    <li><strong>Set up your coach.</strong> Give it a name, pick a voice tone and
+        a style, and choose what matters most to you right now. You can change
+        all of it later.</li>
+    <li><strong>Say why you are doing this.</strong> One sentence, in your own
+        words. The coach brings it back to you on the days it is hard.</li>
+    <li><strong>Set your date.</strong> Your release, your move to home
+        confinement, or the end of supervision. The countdown on Home runs to it.
+        You can skip it if you would rather not see a number.</li>
+    <li><strong>Check in.</strong> Morning and evening, every day. Everything else
+        in the app is built on top of that one habit.</li>
+  </ol>
+</div>
+
+<h2>Frequently asked</h2>
+
+<div class="faq">
+  <h3>Is my journal private?</h3>
+  <p>Yes. Your journal entries, your lesson reflections, the private note on a
+  check-in, and everything you say to the coach stay on your phone. They are not
+  uploaded, because there is nowhere to upload them to. Staff cannot see them.
+  We cannot see them.</p>
+</div>
+
+<div class="faq">
+  <h3>Who sees my check-ins?</h3>
+  <p>If you are using Hope Coach on your own, nobody. If your facility deployed
+  the app under an agreement, your advocate or case manager can open a
+  PIN-protected staff view that shows <strong>participation and safety
+  information only</strong>: whether you checked in and how consistently, mood as
+  a trend, lessons finished, program hours, goals moved, and flags such as missed
+  check-ins. It does not show, and cannot show, the words you wrote. Not your
+  journal, not your reflections, not your check-in note, not one line of your
+  conversation with the coach.</p>
+</div>
+
+<div class="faq">
+  <h3>How do I delete my data?</h3>
+  <p>Open Settings from the Home screen and tap the delete control. Everything is
+  erased from the phone and the app goes back to its welcome screen. Deleting the
+  app itself does the same thing. There is no copy on a server for us to also
+  delete, because there is no server. It is immediate, and it cannot be undone.</p>
+</div>
+
+<div class="faq">
+  <h3>Does it work without internet?</h3>
+  <p>Yes, all of it. Check-ins, the coach, the lessons, the goals, the journal,
+  the scoring. Turn on airplane mode and try it. The only thing that needs a
+  connection is tapping an outbound link in the resource directory, which opens
+  Safari or Maps. If you are on a facility device with limited data, or the
+  signal is bad in your building, the app still works exactly the same.</p>
+</div>
+
+<div class="faq">
+  <h3>What if I am in crisis?</h3>
+  <p>Use the numbers at the top of this page. Call or text <strong>988</strong>,
+  or text <strong>HOME</strong> to <strong>741741</strong>. If you are in
+  immediate danger, call 911.</p>
+  <p>Inside the app, if you type something that suggests you are in a hard place,
+  the coach stops and puts those resources in front of you. That check happens on
+  your phone and the text is not sent anywhere. <strong>The app never dials
+  anything on its own.</strong> Nothing happens unless you tap it.</p>
+</div>
+
+<h2>Troubleshooting</h2>
+
+<div class="card">
+  <h3>The coach's voice is not playing</h3>
+  <p>Check the mute switch on the side of the phone, then the volume, then
+  Settings inside the app where voice can be turned off.</p>
+
+  <h3>Resources are not showing anything near me</h3>
+  <p>Location permission is off. Go to <strong>Settings &rsaquo; Privacy &amp;
+  Security &rsaquo; Location Services &rsaquo; Hope Coach</strong> and choose
+  While Using the App. The directory still works without it; results just are not
+  sorted by distance.</p>
+
+  <h3>My streak reset and I do not think it should have</h3>
+  <p>A streak counts days with at least one check-in, using your phone's local
+  calendar day. Changing time zones or the device date can move a day boundary.</p>
+
+  <h3>I got a new phone</h3>
+  <p>Because nothing is stored on a server, your history does not follow you
+  automatically. Restoring your new phone from an encrypted backup of the old one
+  brings the app's data with it. Setting the new phone up fresh starts you over.</p>
+
+  <h3>Requirements</h3>
+  <p>iPhone running iOS 17.0 or later. Portrait orientation. No internet
+  connection required.</p>
+</div>
+
+<h2>Reaching a person</h2>
+
+<div class="card">
+  <p><strong>Email <a href="mailto:adam@legacyimpactgroupllc.com">adam@legacyimpactgroupllc.com</a></strong></p>
+  <p>Someone reads it. Expect a reply within two business days. Include your
+  iPhone model and iOS version if you are reporting a problem, and tell us what
+  you were doing when it happened.</p>
+  <p style="margin-bottom:0"><strong>Do not email us in an emergency.</strong>
+  Email is not monitored around the clock. Use 988 or 911.</p>
+</div>
+
+<p>If you are a case manager, advocate, or facility administrator with questions
+about deploying Hope Coach, use the same address and say so in the subject line.</p>
+
+<h2>What Hope Coach is not</h2>
+
+<p>Hope Coach is a coaching, education, and accountability tool. It is not medical
+care, not therapy, and not treatment. It does not diagnose, treat, cure, or
+prevent any condition, and it is not a substitute for a doctor, a counselor, your
+supervising officer, or emergency services. Nothing in the app is medical or
+legal advice, and it does not change any condition of your release, your
+supervision, or your program.</p>
+
+<p>If you are in danger, call 911. If you are in crisis, call or text
+<strong>988</strong>.</p>
+
+<footer>
+  <p>Hope Coach is published by Legacy Impact Technologies, LLC and engineered by
+  Ahura AI.<br>
+  &copy; 2026 Legacy Impact Technologies, LLC. All rights reserved.</p>
+  <p><a href="/hopecoach/privacy">Privacy Policy</a> &nbsp;·&nbsp; <a href="/hopecoach">Hope Coach</a></p>
+</footer>
+
+</div>
+</body>
+</html>
